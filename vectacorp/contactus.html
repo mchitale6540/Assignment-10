@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact Us — Vecta Corp.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/skeleton.css">
+  <link rel="stylesheet" href="css/layout.css">
+
+  
+  <script src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+
+  
+  <script src="js/jquery.mobilemenu.js"></script>
+
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+
+  <link rel="stylesheet" href="css/custom-ui.css">
+
+  <script src="//code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+
+
+  <script src="js/ui-setup.js"></script>
+</head>
+<body>
+  <main class="container">
+    <figure class="three columns">
+      <img src="images/logo.gif" class="scale-with-grid" alt="Vecta Corp logo">
+    </figure>
+    
+    <nav class="thirteen columns">
+      <ul id="responsive-menu">
+        <li><a href="index.html" title="Get an overview of Vecta Corp’s platform and wins.">Home</a></li>
+        <li><a href="aboutus.html" title="Meet our leadership and see our new HQ slideshow.">About Us</a></li>
+        <li><a href="solutions.html" title="Vecta Corp. offers 3 solutions for prospecting, converting, and retaining customers.">Solutions</a></li>
+        <li><a href="support.html" title="Browse docs, tips, and resources to succeed with Vecta.">Support</a></li>
+        <li><a href="contactus.html" title="Reach a sales rep and tell us about your needs.">Contact Us</a></li>
+      </ul>
+    </nav>
+    
+    <header class="sixteen columns">
+      <img src="images/header.gif" class="scale-with-grid" alt="Vecta Corp header">
+    </header>
+    
+    <section id="welcome" class="eleven columns">
+      <h4>Contact Us</h4>
+
+      <form name="contactform" action="http://www.vectacorp.com/vc/scripts/contactus.asp" method="post">
+        <fieldset>
+          <legend>Contact a Sales Representative</legend>
+
+          <p>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" maxlength="30" required>
+          </p>
+
+          <p>
+            <label for="companyname">Company Name:</label><br>
+            <input type="text" id="companyname" name="companyname" maxlength="30" required>
+          </p>
+
+          <p>
+            <label for="phonenumber">Phone:</label><br>
+            <input type="tel" id="phonenumber" name="phonenumber" maxlength="25"
+                   required pattern="\d{3}[\-]\d{3}[\-]\d{4}" title="Format: 555-555-5555">
+          </p>
+
+          <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" maxlength="30" required>
+          </p>
+
+          <hr>
+
+          <p><strong>What VectaCorp products are you interested in?</strong></p>
+          <!-- jQuery UI checkboxradio expects input followed by label[for] -->
+          <p>
+            <input type="checkbox" name="product" value="vProspect" id="vProspect">
+            <label for="vProspect">vProspect 2.0</label>
+          </p>
+          <p>
+            <input type="checkbox" name="product" value="vConvert" id="vConvert">
+            <label for="vConvert">vConvert 2.0</label>
+          </p>
+          <p>
+            <input type="checkbox" name="product" value="vRetain" id="vRetain">
+            <label for="vRetain">vRetain 1.0</label>
+          </p>
+
+          <hr>
+
+          <p><strong>What is your current infrastructure?</strong></p>
+          <p>
+            <input type="radio" name="infrastructure" value="Mac" id="Mac">
+            <label for="Mac">Mac</label>
+          </p>
+          <p>
+            <input type="radio" name="infrastructure" value="Linux" id="Linux">
+            <label for="Linux">Linux</label>
+          </p>
+          <p>
+            <input type="radio" name="infrastructure" value="Unix" id="Unix">
+            <label for="Unix">Unix</label>
+          </p>
+          <p>
+            <input type="radio" name="infrastructure" value="Windows" id="Windows">
+            <label for="Windows">Windows</label>
+          </p>
+
+          <hr>
+
+          <p>
+            <label for="companysize"><strong>How many employees do you have?</strong></label><br>
+  
+            <select id="companysize" name="companysize">
+              <option value="1-10">1-10</option>
+              <option value="11-100">11-100</option>
+              <option value="101-1000">101-1000</option>
+              <option value="More than 1000">More than 1000</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="hearaboutus"><strong>How did you hear about us?</strong></label><br>
+         
+            <select id="hearaboutus" name="hearaboutus" multiple size="5">
+              <option value="Magazine Ad">Magazine Ad</option>
+              <option value="Radio Ad">Radio Ad</option>
+              <option value="TV Ad">TV Ad</option>
+              <option value="Word of Mouth">Word of Mouth</option>
+              <option value="Other">Other</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="questions"><strong>Questions or comments for our sales representatives?</strong></label><br>
+            <textarea id="questions" name="questions" cols="30" rows="5"></textarea>
+          </p>
+
+          <p>
+            
+            <input type="submit" name="submit" value="Submit Now">
+          </p>
+        </fieldset>
+      </form>
+    </section>
+    
+    <section id="testimonials" class="five columns">
+      <h4>Map</h4>
+      <p>&nbsp;</p>
+    </section>
+  </main>
+
+ 
+  <script>
+    (function($){
+      $(function(){
+        $('select[multiple]').each(function(){
+          
+          try { $(this).selectmenu('destroy'); } catch(e) {}
+        });
+      });
+    })(jQuery);
+  </script>
+</body>
+</html>

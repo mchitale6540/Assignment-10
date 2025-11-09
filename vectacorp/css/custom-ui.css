@@ -1,0 +1,154 @@
+/* Vertical tabs (About Us) */
+.ui-tabs-vertical { width: 100%; }
+.ui-tabs-vertical .ui-tabs-nav { float: left; width: 22%; }
+.ui-tabs-vertical .ui-tabs-nav li { clear: left; width: 100%; }
+.ui-tabs-vertical .ui-tabs-panel { float: right; width: 75%; }
+
+/* Sticky Quick Nav (Solutions) */
+#quick-nav.is-sticky {
+  position: sticky;
+  top: 10px;
+  z-index: 999;
+}
+
+/* Back-to-top button */
+#back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  text-decoration: none;
+  background: #333;
+  color: #fff;
+  padding: 8px 10px;
+  border-radius: 3px;
+  font-weight: bold;
+  display: inline-block;
+}
+/* Quick Nav look + vertical list */
+#quick-nav { border:1px solid #ddd; background:#fff; padding:10px; border-radius:4px; }
+#quick-nav ul { list-style:none; margin:0; padding:0; }
+#quick-nav li { margin:6px 0; }
+#quick-nav a { text-decoration:none; }
+
+/* Keep it visible while scrolling */
+#quick-nav.is-sticky { position: sticky; top:10px; z-index:999; }
+/* Make the three Home tabs sit side-by-side on one row */
+#home-solutions-tabs .ui-tabs-nav {
+  display: flex;           /* use flex instead of floats */
+  flex-wrap: nowrap;       /* prevent wrapping */
+  gap: 8px;                /* spacing between tabs */
+  align-items: stretch;
+}
+
+#home-solutions-tabs .ui-tabs-nav li {
+  float: none !important;  /* cancel jQuery UI's float */
+  flex: 1 1 0;             /* three equal-width tabs */
+  white-space: nowrap;     /* keep labels on one line */
+  box-sizing: border-box;
+}
+
+#home-solutions-tabs .ui-tabs-nav li a {
+  display: block;
+  text-align: center;
+  padding: 8px 10px;
+  font-size: 14px;         /* slightly smaller so they fit */
+}
+
+/* Optional: allow wrapping on very small screens */
+@media (max-width: 480px) {
+  #home-solutions-tabs .ui-tabs-nav {
+    flex-wrap: wrap;       /* let them stack on phones */
+  }
+  #home-solutions-tabs .ui-tabs-nav li {
+    flex: 1 0 100%;
+  }
+}
+
+/* Management Team: force vertical tabs side-by-side with flex */
+#mgmt-tabs.ui-tabs-vertical {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;               /* space between the nav and panel */
+}
+
+/* Left column: tab list */
+#mgmt-tabs.ui-tabs-vertical .ui-tabs-nav {
+  float: none;             /* cancel float version */
+  width: auto;
+  flex: 0 0 220px;         /* fixed-ish sidebar width */
+  padding: 0;              /* neat edge */
+}
+
+/* Make each tab full width in the column */
+#mgmt-tabs.ui-tabs-vertical .ui-tabs-nav li {
+  float: none;
+  width: 100%;
+  margin: 0 0 6px 0;
+}
+
+/* Right column: tab content */
+#mgmt-tabs.ui-tabs-vertical .ui-tabs-panel {
+  float: none;
+  width: auto;
+  flex: 1 1 auto;          /* fill remaining space */
+}
+
+/* Optional: tighten the panel’s inner spacing a bit */
+#mgmt-tabs .ui-tabs-panel {
+  padding: 12px 16px;
+}
+/* HQ gallery under the slideshow */
+.hq-gallery img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 10px 0;
+}
+/* Make selected tab text black instead of white (for management team) */
+#mgmt-tabs .ui-tabs-nav li.ui-tabs-active a {
+  color: #000 !important;         /* black text on active tab */
+  font-weight: bold;              /* make it stand out */
+}
+/* Bold the manager title line */
+#mgmt-tabs h5 {
+  font-weight: bold;
+  font-size: 1.05em;   /* optional: make it slightly larger */
+  margin-bottom: 6px;
+}
+/* Quick Nav container: boxed look + sticky */
+#quick-nav {
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 4px;
+  padding: 0;                 /* accordion will manage padding */
+}
+#quick-nav.is-sticky {        /* already used by your JS */
+  position: sticky;
+  top: 10px;
+  z-index: 999;
+}
+
+/* Accordion header bar */
+#quick-nav-acc .ui-accordion-header {
+  padding: 8px 10px;
+  font-weight: 600;
+}
+
+/* List inside panel */
+#quick-nav .quick-list {
+  list-style: none;
+  margin: 0;
+  padding: 8px 12px 10px;
+}
+#quick-nav .quick-list li { margin: 6px 0; }
+
+/* Override top-nav link styling */
+#quick-nav .quick-list a {
+  color: #222;               /* dark text */
+  text-decoration: underline;
+  font-size: 14px;
+  line-height: 1.3;
+}
+#quick-nav .quick-list a:hover {
+  text-decoration: none;
+}
